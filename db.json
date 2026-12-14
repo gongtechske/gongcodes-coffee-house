@@ -1,0 +1,61 @@
+{
+  "store_info": [
+    {
+      "id": "1",
+      "name": "GongCodes Coffee House",
+      "description": "Your destination for exceptional coffee.",
+      "phone_number": "555-5555"
+    }
+  ],
+  "coffee": [
+    {
+      "id": "1",
+      "name": "Vanilla Bean",
+      "description": "Medium Roast, nutty flavor",
+      "origin": "Colombia",
+      "price": 10,
+      "location": "Location 1"
+    },
+    {
+      "id": "2",
+      "name": "House Blend",
+      "description": "Dark Roast, rich flavor",
+      "origin": "Vietnam",
+      "price": 12,
+      "location": "Location 2"
+    },
+    {
+      "id": "3",
+      "name": "Arabica Gold",
+      "description": "Smooth roast with chocolate notes",
+      "origin": "Ethiopia",
+      "price": 15,
+      "location": "Location 1"
+    },
+    {
+      "id": "4",
+      "name": "Espresso Roast",
+      "description": "Bold roast with a rich aroma",
+      "origin": "Brazil",
+      "price": 14,
+      "location": "Location 3"
+    },
+    {
+      "id": "5",
+      "name": "Caramel Delight",
+      "description": "Medium roast with caramel notes",
+      "origin": "Kenya",
+      "price": 16,
+      "location": "Location 4"
+    },
+    {
+      "id": "6",
+      "name": "Dark Velvet",
+      "description": "Full-bodied dark roast",
+      "origin": "Vietnam",
+      "price": 13,
+      "location": "Location 2"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
